@@ -1,0 +1,27 @@
+{
+  "_id": { "$oid": "6720a1c4e8b3f5a2d9c04e11" },
+  "name": "Dastarkhan House",
+  "cuisines": ["kazakh", "uzbek"],
+  "phone": "+77172550134",
+  "address": "Kabanbay Batyr Ave 34, Astana",
+  "location": { "type": "Point", "coordinates": [71.4106, 51.1185] },
+  "openingHours": { "open": "10:00", "close": "23:00" },
+  "isOpen": true,
+  "deliveryFee": 600,
+  "minOrder": 2500,
+  "rating": { "sum": 3318, "count": 720, "avg": 4.6 },
+  "latestReviews": [
+    { "_id": { "$oid": "6741d2f07c1e9b48a5f36d02" }, "customerName": "Aigerim S.", "rating": 5,
+      "text": "Beshbarmak arrived hot, portions are generous.",
+      "createdAt": { "$date": "2026-12-14T14:52:00Z" } }
+  ],
+  "menu": [
+    { "_id": { "$oid": "6720a1c4e8b3f5a2d9c04e21" }, "name": "Beshbarmak with beef",
+      "category": "Main dishes", "description": "Hand-rolled noodles, boiled beef, onion broth",
+      "price": 3200, "isAvailable": true },
+    { "_id": { "$oid": "6720a1c4e8b3f5a2d9c04e22" }, "name": "Tashkent plov",
+      "category": "Main dishes", "description": "Rice, lamb, yellow carrot, chickpeas",
+      "price": 2400, "isAvailable": true }
+  ],
+  "createdAt": { "$date": "2025-11-03T06:20:00Z" }
+}

@@ -1,0 +1,14 @@
+{
+  "_id": { "$oid": "6731b7d95f2c8e40b1a6f301" },
+  "name": "Aigerim Sadykova",
+  "phone": "+77015550172",
+  "email": "aigerim.sadykova@example.com",
+  "addresses": [
+    { "label": "Home", "street": "Mangilik El Ave 28", "apartment": "114",
+      "location": { "type": "Point", "coordinates": [71.4287, 51.0953] }, "isDefault": true },
+    { "label": "Work", "street": "Dostyk St 16", "apartment": "office 7",
+      "location": { "type": "Point", "coordinates": [71.4302, 51.1259] }, "isDefault": false }
+  ],
+  "favoriteRestaurantIds": [{ "$oid": "6720a1c4e8b3f5a2d9c04e11" }],
+  "createdAt": { "$date": "2026-02-11T09:14:00Z" }
+}

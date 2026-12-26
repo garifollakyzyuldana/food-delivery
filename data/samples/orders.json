@@ -1,0 +1,29 @@
+{
+  "_id": { "$oid": "6744086c9e51d3b7c8a2f0d4" },
+  "customer": { "_id": { "$oid": "6731b7d95f2c8e40b1a6f301" },
+                "name": "Aigerim Sadykova", "phone": "+77015550172" },
+  "restaurant": { "_id": { "$oid": "6720a1c4e8b3f5a2d9c04e11" }, "name": "Dastarkhan House",
+                  "address": "Kabanbay Batyr Ave 34, Astana" },
+  "courier": { "_id": { "$oid": "6725c0e83a9d7b16f4e2a805" },
+               "name": "Timur Akhmetov", "phone": "+77475550119" },
+  "deliveryAddress": { "street": "Mangilik El Ave 28", "apartment": "114",
+                       "location": { "type": "Point", "coordinates": [71.4287, 51.0953] } },
+  "items": [
+    { "itemId": { "$oid": "6720a1c4e8b3f5a2d9c04e21" },
+      "name": "Beshbarmak with beef", "price": 3200, "quantity": 1 },
+    { "itemId": { "$oid": "6720a1c4e8b3f5a2d9c04e22" },
+      "name": "Tashkent plov", "price": 2400, "quantity": 2 }
+  ],
+  "deliveryFee": 600,
+  "total": 8600,
+  "payment": { "method": "card", "status": "paid" },
+  "status": "on_the_way",
+  "statusHistory": [
+    { "status": "placed", "at": { "$date": "2026-12-18T13:58:12Z" } },
+    { "status": "accepted", "at": { "$date": "2026-12-18T13:59:40Z" } },
+    { "status": "cooking", "at": { "$date": "2026-12-18T14:03:15Z" } },
+    { "status": "ready", "at": { "$date": "2026-12-18T14:21:05Z" } },
+    { "status": "on_the_way", "at": { "$date": "2026-12-18T14:24:30Z" } }
+  ],
+  "createdAt": { "$date": "2026-12-18T13:58:12Z" }
+}

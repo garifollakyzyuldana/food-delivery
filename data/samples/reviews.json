@@ -1,0 +1,9 @@
+{
+  "_id": { "$oid": "6741d2f07c1e9b48a5f36d02" },
+  "orderId": { "$oid": "674103a85b7f2e19c6d48a30" },
+  "restaurantId": { "$oid": "6720a1c4e8b3f5a2d9c04e11" },
+  "customer": { "_id": { "$oid": "6731b7d95f2c8e40b1a6f301" }, "name": "Aigerim S." },
+  "rating": 5,
+  "text": "Beshbarmak arrived hot, portions are generous.",
+  "createdAt": { "$date": "2026-12-14T14:52:00Z" }
+}
